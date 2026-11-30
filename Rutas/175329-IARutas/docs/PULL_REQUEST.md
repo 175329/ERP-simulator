@@ -26,8 +26,9 @@ Closes #<numero-del-issue>
 
 # Evidencias
 
-- Ejecución en GitHub Actions: <enlace a la ejecución del workflow>
-- Artefacto `evidencias-agente-rutas-175329`: `reporte_neo4j.md`, `resultado_neo4j.json`, `pruebas_unitarias.txt`, `pruebas_integracion.txt`
+- Ejecución en GitHub Actions: https://github.com/175329/ERP-simulator/actions/runs/46366581330
+- Reporte contra Neo4j: `Rutas/175329-IARutas/evidencias/reporte_neo4j.md` (también en el artefacto `evidencias-agente-rutas-175329`)
+- Resultados de pruebas en CI: `evidencias/pruebas_unitarias_ci.txt` (21 aprobadas) y `evidencias/pruebas_integracion_ci.txt` (4 aprobadas contra Neo4j)
 - Reporte en modo memoria: `Rutas/175329-IARutas/evidencias/reporte_memoria.md`
 - Capturas: `Rutas/175329-IARutas/evidencias/capturas/`
 
